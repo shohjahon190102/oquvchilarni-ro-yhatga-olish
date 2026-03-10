@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O‘quv Kursi Boshqaruvi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1 class="title">O‘quv Kursi Boshqaruvi</h1>
+
+    <div class="dashboard-main">
+        <div class="container card-panel">
+            <h2 class="panel-title">Yangi o‘quvchi</h2>
+            <form id="courseForm">
+
+                <input type="text" id="name" placeholder="Ism familiya" required>
+
+                <select id="gender">
+                    <option value="Erkak">Erkak</option>
+                    <option value="Ayol">Ayol</option>
+                </select>
+
+                <input type="date" id="birth" required>
+
+                <select id="subject">
+                    <option value="Ingliz tili">Ingliz tili</option>
+                    <option value="Matematika">Matematika</option>
+                    <option value="Fizika">Fizika</option>
+                </select>
+
+                <select id="time">
+                    <option value="Ertalab">Ertalab</option>
+                    <option value="Peshin">Kechqurun</option>
+                </select>
+
+                <select id="days">
+                    <option value="Juft kunlari">Juft kunlari</option>
+                    <option value="Toq kunlari">Toq kunlari</option>
+                </select>
+
+                <input type="text" id="phone" placeholder="Telefon raqami" required>
+
+                <button type="button" id="submitBtn" onclick="handleSubmit()">Qo‘shish</button>
+
+            </form>
+        </div>
+
+        <div class="card-panel charts-panel">
+            <h2 class="panel-title">Statistika</h2>
+            <div class="charts-grid">
+                <div class="chart-block">
+                    <h3>Fanlar bo‘yicha</h3>
+                    <canvas id="subjectChart"></canvas>
+                </div>
+                <div class="chart-block">
+                    <h3>Vaqt bo‘yicha</h3>
+                    <canvas id="timeChart"></canvas>
+                </div>
+                <div class="chart-block">
+                    <h3>Kun Bo'yicha</h3>
+                    <canvas id="dayChart"></canvas>
+                </div>
+                <div class="chart-block">
+                    <h3>Jins bo'yicha </h3>
+                    <canvas id="genderChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-panel list-panel">
+        <h2 class="panel-title">Ro‘yxat</h2>
+        <div id="list"></div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
